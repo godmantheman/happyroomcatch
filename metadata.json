@@ -1,0 +1,5 @@
+{
+  "name": "AI 캐치마인드: 멍청해지는 AI",
+  "description": "그림을 그려서 AI가 맞추게 하세요! 스테이지가 올라갈수록 AI는 멍청해지고 시간은 촉박해집니다.",
+  "requestFramePermissions": []
+}
